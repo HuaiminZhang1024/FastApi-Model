@@ -95,5 +95,5 @@ app.include_router(your_router_2)
 **可以根据需要调整日志级别，当前设置为 INFO，可以通过修改 logger 配置来调整**
 
 
-# Happy Codeing! 😎👨💻
-# 用AI守护世界和平！🛡️🔍
+# Happy Coding! 😎👨💻
+
