@@ -35,7 +35,7 @@ results = inferVedio(para1, para2, ....)
 ```bash
 python main.py
 ```
-### 服务将在 http://0.0.0.0:10086 燃情启动！🔥
+### 服务将在 http://0.0.0.0:10086启动！🔥
 
 # 接口使用指南 📮
 
